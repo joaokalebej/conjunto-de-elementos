@@ -1,4 +1,4 @@
-﻿ using System.Collections;
+﻿namespace ConjuntoDeElementos;
 
  public class Network
  {

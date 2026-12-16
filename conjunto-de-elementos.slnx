@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ConjuntoDeElementos/ConjuntoDeElementos.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ConjuntoDeElementos.Tests/ConjuntoDeElementos.Tests.csproj" />
+  </Folder>
+</Solution>

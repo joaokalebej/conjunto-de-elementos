@@ -12,7 +12,7 @@ Este é um repositório de exemplo para você começar a desenvolver a questão,
 - Não esqueça o [.gitignore](https://www.toptal.com/developers/gitignore)
 - Se está usando github pessoal, referencie que é um challenge by coodesh:  
 
->  This is a challenge by [Coodesh](https://coodesh.com/)
+>  This is a challenge by [Coodesh](https://coodesh.com/) 
 
 ## Finalização e Instruções para a Apresentação
 
